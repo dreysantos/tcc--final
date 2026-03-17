@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TCC Mecatrônica PRO</title>
+
+    <link rel="stylesheet" href="assents/css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>🚀 Sistema Inteligente de Sensores</h1>
+        <p>Simulação de automação industrial</p>
+    </header>
+
+    <section>
+
+        <div class="card destaque">
+            <h2>💡 Simulação</h2>
+            <p>Clique nos sensores ou ative automático</p>
+            <button id="btn-auto" onclick="modoAuto()">▶️ Automático</button>
+        </div>
+
+        <div class="card">
+            <h2>Sensores</h2>
+
+            <div class="grid">
+                <div class="sensor indutivo" onclick="ativarSensor('indutivo')">
+                    <h3>Indutivo</h3>
+                    <p>Metal</p>
+                </div>
+
+                <div class="sensor capacitivo" onclick="ativarSensor('capacitivo')">
+                    <h3>Capacitivo</h3>
+                    <p>Plástico</p>
+                </div>
+
+                <div class="sensor ir" onclick="ativarSensor('ir')">
+                    <h3>IR</h3>
+                    <p>Presença</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>LEDs</h2>
+            <div class="leds">
+                <div class="led" id="led-indutivo"></div>
+                <div class="led" id="led-capacitivo"></div>
+                <div class="led" id="led-ir"></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Gráfico</h2>
+            <canvas id="grafico"></canvas>
+        </div>
+
+        <div class="card">
+            <h2>Log</h2>
+            <ul id="log"></ul>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>TCC 2026</p>
+    </footer>
+
+    <script src="assents/js/script.js"></script>
+</body>
+
+</html>
